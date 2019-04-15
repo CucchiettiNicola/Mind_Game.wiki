@@ -23,13 +23,8 @@ What have we learned?
 We learned how to use the programs we respectively used, witch are Blender and Unity 3D with
 Visual Studio that uses C# language.
 ## FAQ
-Q) Does the development of this game requires an advanced knowledge of any graphic design
-software?
-A) No, it’s not a walk in the park but neither so difficult to understand and learn.
-For both Blender and Unity we just watched some tutorial videos and learned to use both
-quite fast.
-Q) Are you going to create more games that use the brain’s electrical activity? If so, are you
-going to use other technologies?
-A) We don’t know if we are going to create any other game but we are going to implement
-the Eye Tracker technology in this game and combine it with the Emotiv Epoc headset to
-make it easier to play.
+* Q) Does the development of this game requires an advanced knowledge of any graphic design software?
+* A) No, it’s not a walk in the park but neither so difficult to understand and learn.
+For both Blender and Unity we just watched some tutorial videos and learned to use both quite fast.
+* Q) Are you going to create more games that use the brain’s electrical activity? If so, are you going to use other technologies?
+* A) We don’t know if we are going to create any other game but we are going to implement the Eye Tracker technology in this game and combine it with the Emotiv Epoc headset to make it easier to play.
